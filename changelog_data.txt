@@ -1,0 +1,9 @@
+-change log data aw11
+-steer rack adapter +5mm
+-drop cut knuckle modfied
+-sway bar R Package
+-OsGiken TS Series twin plate clutch
+-added option ARB
+-added damper basic adjustment
+-added variant suspension setup
+-added variant diff option
